@@ -1,0 +1,6 @@
+{
+  "_comment": "Copy this to settings.local.json (gitignored) for personal-only overrides. Example below disables the Stop hook for quick scratch sessions.",
+  "hooks": {
+    "Stop": []
+  }
+}

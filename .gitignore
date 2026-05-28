@@ -1,0 +1,17 @@
+# Personal Claude Code overrides (never committed)
+CLAUDE.local.md
+.claude/settings.local.json
+
+# Env / secrets
+.env
+.env.local
+.env.*.local
+
+# Stack-common
+node_modules/
+.venv/
+__pycache__/
+*.pyc
+dist/
+build/
+.DS_Store
